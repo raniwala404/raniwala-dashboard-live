@@ -1,1 +1,1 @@
-{"lastSync":"","dataSynced":"","busy":true,"refreshTill":"fast download of all December days running - December numbers about 9 PM","lastTry":"2026-12-31 16:14","ok":true,"msg":"GitHub is reading the current month from the ERP API","hour":9}
+{"lastSync":"","dataSynced":"","busy":true,"refreshTill":"margin loaded - downloading December days","lastTry":"2026-12-31 16:14","ok":false,"msg":"API token missing: add the GitHub secret RANIWALA_API_TOKEN","hour":9}
